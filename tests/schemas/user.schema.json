@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "required": ["id", "name", "email", "age", "createdAt"],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "email": { "type": "string", "format": "email" },
+    "age": { "type": "number" },
+    "createdAt": { "type": "string", "format": "date-time" }
+  }
+}
